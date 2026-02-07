@@ -1,0 +1,1 @@
+iOS weather app built with SwiftUI, Clean Architecture, MVVM, Combine, and Swinject. Features animated weather backgrounds (rain, snow, lightning, clouds), city search, location-based forecasts, and WidgetKit home screen widgets.
